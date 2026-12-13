@@ -1,0 +1,16 @@
+{
+  "name": "realm-of-possibilities",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A voxel world where a mortal society of LLM agents, founded by Adam and Eve, evolves on its own.",
+  "scripts": {
+    "start": "node harness/server.js",
+    "resume": "node harness/server.js --resume",
+    "kill": "node scripts/kill.js"
+  },
+  "dependencies": {
+    "three": "^0.187.0",
+    "ws": "^8.23.2"
+  }
+}
